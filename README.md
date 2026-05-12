@@ -4,7 +4,7 @@ This project implements the Advanced Encryption Standard (AES) in a dedicated AS
 
 The system was fully verified using UVM and taken through a complete RTL-to-GDSII Physical Design flow.
 
-![System Architecture](Docs/architecture.png)
+![System Architecture](Docs/architecture.jpg)
 
 *Figure: Top Level Architecture integrating the Cipher Unit, Mode Selection Unit, and Communication Interfaces.*
 
